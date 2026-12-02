@@ -88,6 +88,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.01em; }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
 .brand-name { font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; letter-spacing: 0.14em; color: var(--navy); }
 .brand-sub { font-family: var(--font-display); font-weight: 500; font-size: 0.6rem; letter-spacing: 0.42em; color: var(--text-muted); margin-top: 0.3rem; }
+.brand-tag { font-size: 0.68rem; font-weight: 500; font-style: italic; letter-spacing: 0.02em; color: var(--teal, #0f8080); margin-top: 0.4rem; white-space: nowrap; }
 
 .nav-main { flex: 1; display: flex; justify-content: center; }
 .nav-links { display: flex; align-items: center; gap: 0.25rem; list-style: none; }
@@ -464,6 +465,7 @@ a.contact-tile:hover { border-color: rgba(223, 186, 135, 0.7); box-shadow: var(-
   .brand-mark { width: 40px; height: 40px; }
   .brand-name { font-size: 1.1rem; }
   .brand-sub { font-size: 0.52rem; letter-spacing: 0.36em; }
+  .brand-tag { font-size: 0.6rem; margin-top: 0.3rem; }
   .cards-grid-3, .cards-grid, .cards-grid-2 { grid-template-columns: 1fr; }
   .form-grid { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
